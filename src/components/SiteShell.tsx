@@ -100,14 +100,14 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               </a>
             </div>
 
-            <button
+            {/* <button
               type="button"
               onClick={() => setLargeText((prev) => !prev)}
               className="inline-flex items-center gap-1.5 rounded-full border border-[#CBD8E0] bg-white px-3 py-1 text-[11px] font-semibold text-[#014E66] hover:border-[#0083A9] cursor-pointer"
             >
               <Type className="w-3.5 h-3.5 text-[#0083A9]" />
               {largeText ? "Standard Text Size" : "Larger Reading Text (A+)"}
-            </button>
+            </button> */}
           </div>
         </div>
       )}
