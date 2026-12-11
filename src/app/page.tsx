@@ -47,10 +47,10 @@ export default function HomePage() {
         <section className="relative overflow-hidden bg-gradient-to-b from-[#F4F9FB] to-white border-b border-[#DCE7ED]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6 space-y-6 animate-fade-up">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#0083A9]/25 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#014E66]">
+              {/* <div className="inline-flex items-center gap-2 rounded-full border border-[#0083A9]/25 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#014E66]">
                 <span className="w-2 h-2 rounded-full bg-[#FF7F32]" />
                 Homewood & South Chicagoland Senior Care
-              </div>
+              </div> */}
 
               <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[54px] font-bold text-[#014E66] leading-[1.12] tracking-tight">
                 You can&apos;t always be there.{" "}

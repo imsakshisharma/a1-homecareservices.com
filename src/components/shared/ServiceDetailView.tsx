@@ -60,10 +60,10 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
 
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="max-w-3xl space-y-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7F2] border border-[#FF7F32]/30 px-3 py-1 text-xs font-bold text-[#E06319]">
+              {/* <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7F2] border border-[#FF7F32]/30 px-3 py-1 text-xs font-bold text-[#E06319]">
                 <Clock className="w-3.5 h-3.5" />
                 {service.scheduleNote}
-              </span>
+              </span> */}
               <h1
                 className={`text-3xl sm:text-5xl font-bold text-[#014E66] pt-1 ${
                   design === "A" ? "font-editorial" : "font-extrabold"

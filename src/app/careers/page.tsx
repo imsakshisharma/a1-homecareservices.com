@@ -38,7 +38,7 @@ export default function CareersPage() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5 animate-fade-up">
-            <span
+            {/* <span
               className={`inline-flex items-center gap-2 px-3.5 py-1 text-xs font-semibold ${
                 design === "A"
                   ? "rounded-full bg-white border border-[#0083A9]/25 text-[#014E66]"
@@ -47,7 +47,7 @@ export default function CareersPage() {
             >
               <Briefcase className="w-3.5 h-3.5 text-[#FF7F32]" />
               Home Care Careers in Homewood & South Chicagoland
-            </span>
+            </span> */}
             <h1
               className={`text-4xl sm:text-5xl font-bold text-[#014E66] leading-tight ${
                 design === "A" ? "font-editorial" : "font-extrabold"
