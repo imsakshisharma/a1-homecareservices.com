@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --a1-deep-teal: #014e66;
+  --a1-teal: #0083a9;
+  --a1-aqua: #00c1cf;
+  --a1-orange: #ff7f32;
+  --a1-orange-deep: #e06319;
+  --a1-ink: #1b2a34;
+  --a1-muted: #50485b;
+  --a1-ice: #f4f9fb;
+  --a1-warm: #fff7f2;
+  --font-serif-editorial: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-sans-clean: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans-clean);
+  color: var(--a1-ink);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: var(--font-serif-editorial);
+}
+
+@keyframes gentleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: gentleFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hover-lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+}
