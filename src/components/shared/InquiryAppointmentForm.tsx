@@ -59,8 +59,8 @@ export function InquiryAppointmentForm({
 
   const inputClass =
     variant === "v1"
-      ? "w-full rounded-lg border border-[#CBD8E0] bg-white px-3.5 py-2.5 text-sm text-[#1B2A34] placeholder:text-[#7A8B95] focus:border-[#0083A9] focus:outline-none focus:ring-2 focus:ring-[#0083A9]/20"
-      : "w-full rounded-xl border border-[#D4E2E8] bg-[#FBFDFF] px-4 py-3 text-sm text-[#1B2A34] placeholder:text-[#7A8B95] focus:border-[#0083A9] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#00C1CF]/25";
+      ? "w-full rounded-lg border border-[#C6D2E4] bg-white px-3.5 py-2.5 text-sm text-[#0F1D36] placeholder:text-[#6B7A90] focus:border-[#1A3E7A] focus:outline-none focus:ring-2 focus:ring-[#1A3E7A]/20"
+      : "w-full rounded-xl border border-[#D3DCEB] bg-[#FAFBFD] px-4 py-3 text-sm text-[#0F1D36] placeholder:text-[#6B7A90] focus:border-[#1A3E7A] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#FF6A00]/25";
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -116,24 +116,24 @@ export function InquiryAppointmentForm({
   if (submittedData) {
     const preview = submittedData.adminNotificationPreview;
     return (
-      <div className="rounded-2xl border border-[#0083A9]/30 bg-[#F4F9FB] p-6 sm:p-8 shadow-sm">
+      <div className="rounded-2xl border border-[#1A3E7A]/30 bg-[#F3F6FA] p-6 sm:p-8 shadow-sm">
         <div className="flex items-start gap-4">
-          <div className="w-11 h-11 rounded-full bg-[#0083A9] text-white flex items-center justify-center shrink-0">
+          <div className="w-11 h-11 rounded-full bg-[#0A224E] text-white flex items-center justify-center shrink-0">
             <CheckCircle2 className="w-6 h-6" />
           </div>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#0083A9]">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#1A3E7A]">
               Request Confirmed
             </p>
-            <h3 className="text-2xl font-bold text-[#014E66] mt-1">
+            <h3 className="text-2xl font-bold text-[#0A224E] mt-1">
               We Received Your Request
             </h3>
-            <p className="text-sm text-[#50485B] mt-2">
+            <p className="text-sm text-[#4A5568] mt-2">
               Reference ID: <strong>{submittedData.referenceId}</strong>. A care
               coordinator will reach out promptly, or call us directly at{" "}
               <a
                 href={SITE_CONFIG.contact.phoneHref}
-                className="font-semibold text-[#0083A9] underline"
+                className="font-semibold text-[#1A3E7A] underline"
               >
                 {SITE_CONFIG.contact.phone}
               </a>
@@ -142,8 +142,8 @@ export function InquiryAppointmentForm({
           </div>
         </div>
 
-        <div className="mt-5 rounded-xl border border-[#CBD8E0] bg-white p-4 text-sm space-y-1">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF7F32] mb-2">
+        <div className="mt-5 rounded-xl border border-[#C6D2E4] bg-white p-4 text-sm space-y-1">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF6A00] mb-2">
             <Mail className="w-4 h-4" />
             Admin Notification Preview
           </div>
@@ -166,7 +166,7 @@ export function InquiryAppointmentForm({
             setMessage("");
             setErrors({});
           }}
-          className="mt-5 rounded-lg bg-[#014E66] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#0083A9] transition-colors"
+          className="mt-5 rounded-lg bg-[#0A224E] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1A3E7A] transition-colors"
         >
           Send Another Message
         </button>
@@ -175,15 +175,15 @@ export function InquiryAppointmentForm({
   }
 
   return (
-    <div className="rounded-2xl border border-[#D4E2E8] bg-white p-6 sm:p-8 shadow-sm">
-      <div className="grid grid-cols-2 gap-2 rounded-xl bg-[#F4F9FB] p-1.5 border border-[#E2EDF2]">
+    <div className="rounded-2xl border border-[#D3DCEB] bg-white p-6 sm:p-8 shadow-sm">
+      <div className="grid grid-cols-2 gap-2 rounded-xl bg-[#F3F6FA] p-1.5 border border-[#E5EAF3]">
         <button
           type="button"
           onClick={() => setInquiryType("appointment")}
           className={`flex items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
             inquiryType === "appointment"
-              ? "bg-[#014E66] text-white shadow-sm"
-              : "text-[#50485B] hover:text-[#014E66]"
+              ? "bg-[#0A224E] text-white shadow-sm"
+              : "text-[#4A5568] hover:text-[#0A224E]"
           }`}
         >
           <CalendarCheck className="w-4 h-4" />
@@ -194,8 +194,8 @@ export function InquiryAppointmentForm({
           onClick={() => setInquiryType("general")}
           className={`flex items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
             inquiryType === "general"
-              ? "bg-[#014E66] text-white shadow-sm"
-              : "text-[#50485B] hover:text-[#014E66]"
+              ? "bg-[#0A224E] text-white shadow-sm"
+              : "text-[#4A5568] hover:text-[#0A224E]"
           }`}
         >
           <MessageSquare className="w-4 h-4" />
@@ -212,7 +212,7 @@ export function InquiryAppointmentForm({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Your Full Name *
             </label>
             <input
@@ -228,7 +228,7 @@ export function InquiryAppointmentForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Phone Number *
             </label>
             <input
@@ -246,7 +246,7 @@ export function InquiryAppointmentForm({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Email Address *
             </label>
             <input
@@ -262,7 +262,7 @@ export function InquiryAppointmentForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Closest Office Location
             </label>
             <select
@@ -283,7 +283,7 @@ export function InquiryAppointmentForm({
           <>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
                   Primary Care Service Needed
                 </label>
                 <select
@@ -300,7 +300,7 @@ export function InquiryAppointmentForm({
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
                   Who Is Care For?
                 </label>
                 <select
@@ -324,7 +324,7 @@ export function InquiryAppointmentForm({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
                   Preferred Assessment Date
                 </label>
                 <input
@@ -336,7 +336,7 @@ export function InquiryAppointmentForm({
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+                <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
                   Preferred Callback / Visit Window
                 </label>
                 <select
@@ -360,7 +360,7 @@ export function InquiryAppointmentForm({
         )}
 
         <div>
-          <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+          <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
             {inquiryType === "appointment"
               ? "Tell Us About Daily Routine & Care Needs *"
               : "How Can We Help You? *"}
@@ -371,7 +371,7 @@ export function InquiryAppointmentForm({
             onChange={(e) => setMessage(e.target.value)}
             placeholder={
               inquiryType === "appointment"
-                ? "Example: Looking for morning hourly assistance in Homewood for meals, mobility, and companionship 4 days per week."
+                ? "Example: Looking for morning hourly assistance in Chicago or Homewood for meals, mobility, and companionship 4 days per week."
                 : "Ask about rates, service availability in your town, or scheduling options..."
             }
             className={inputClass}
@@ -382,13 +382,13 @@ export function InquiryAppointmentForm({
         </div>
 
         <div className="pt-2 flex flex-wrap items-center justify-between gap-4">
-          <span className="text-xs text-[#50485B]">
+          <span className="text-xs text-[#4A5568]">
             No long-term contracts. Free, no-obligation in-home consultation.
           </span>
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex items-center gap-2 rounded-xl bg-[#FF7F32] hover:bg-[#E06319] disabled:opacity-60 px-6 py-3 text-sm font-bold text-white shadow-sm transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#FF6A00] hover:bg-[#D95200] disabled:opacity-60 px-6 py-3 text-sm font-bold text-white shadow-sm transition-colors cursor-pointer"
           >
             <Send className="w-4 h-4" />
             {submitting

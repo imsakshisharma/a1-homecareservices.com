@@ -7,10 +7,10 @@ export function PrototypeBar() {
   const { design, setDesign } = useDesign();
 
   return (
-    <div className="bg-[#0B222E] text-white text-xs border-b border-white/15">
+    <div className="bg-[#071633] text-white text-xs border-b border-white/15">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2.5">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-0.5 font-medium text-[#7FE6EE]">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-0.5 font-medium text-[#FFB36B]">
             <Layers className="w-3.5 h-3.5" />
             Design Preview
           </span>
@@ -19,7 +19,7 @@ export function PrototypeBar() {
             <strong className="text-white">
               {design === "A"
                 ? "Design A (Editorial Harbor)"
-                : "Design B (Sunlit Care Hub)"}
+                : "Design B (Selected Concept)"}
             </strong>
           </span>
         </div>
@@ -34,7 +34,7 @@ export function PrototypeBar() {
             onClick={() => setDesign("A")}
             className={`px-3 py-1 rounded-md text-xs font-semibold transition-all cursor-pointer ${
               design === "A"
-                ? "bg-[#FF7F32] text-white shadow-sm"
+                ? "bg-[#1A3E7A] text-white shadow-sm"
                 : "text-white/80 hover:text-white"
             }`}
           >
@@ -45,7 +45,7 @@ export function PrototypeBar() {
             onClick={() => setDesign("B")}
             className={`px-3 py-1 rounded-md text-xs font-semibold transition-all cursor-pointer ${
               design === "B"
-                ? "bg-[#00C1CF] text-[#012936] shadow-sm font-bold"
+                ? "bg-[#FF6A00] text-white shadow-sm font-bold"
                 : "text-white/80 hover:text-white"
             }`}
           >

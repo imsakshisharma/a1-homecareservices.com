@@ -36,42 +36,38 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
       <section
         className={
           design === "A"
-            ? "bg-[#F4F9FB] border-b border-[#DCE7ED] py-12"
-            : "bg-gradient-to-r from-[#F4F9FB] to-[#FFF7F2] border-b border-[#DCE7ED] py-12"
+            ? "bg-[#F3F6FA] border-b border-[#DCE3EE] py-12"
+            : "bg-gradient-to-r from-[#F3F6FA] to-[#FFF6EE] border-b border-[#DCE3EE] py-12"
         }
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 animate-fade-up">
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-[#50485B]"
+            className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-[#4A5568]"
           >
-            <Link href="/" className="hover:text-[#0083A9]">
+            <Link href="/" className="hover:text-[#1A3E7A]">
               Home
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
-            <Link href="/services" className="hover:text-[#0083A9]">
+            <Link href="/services" className="hover:text-[#1A3E7A]">
               Our Services
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="font-semibold text-[#014E66]">
+            <span className="font-semibold text-[#0A224E]">
               {service.title}
             </span>
           </nav>
 
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="max-w-3xl space-y-2">
-              {/* <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7F2] border border-[#FF7F32]/30 px-3 py-1 text-xs font-bold text-[#E06319]">
-                <Clock className="w-3.5 h-3.5" />
-                {service.scheduleNote}
-              </span> */}
               <h1
-                className={`text-3xl sm:text-5xl font-bold text-[#014E66] pt-1 ${
+                className={`text-3xl sm:text-5xl font-bold text-[#0A224E] pt-1 ${
                   design === "A" ? "font-editorial" : "font-extrabold"
                 }`}
               >
                 {service.title}
               </h1>
-              <p className="text-base sm:text-lg text-[#50485B]">
+              <p className="text-base sm:text-lg text-[#4A5568]">
                 {service.tagline}
               </p>
             </div>
@@ -80,7 +76,7 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
               href={`/contact?mode=appointment&service=${encodeURIComponent(
                 service.title
               )}`}
-              className={`inline-flex items-center gap-2 bg-[#FF7F32] hover:bg-[#E06319] px-6 py-3.5 text-sm font-bold text-white shrink-0 transition-colors ${
+              className={`inline-flex items-center gap-2 bg-[#FF6A00] hover:bg-[#D95200] px-6 py-3.5 text-sm font-bold text-white shrink-0 transition-colors ${
                 design === "A" ? "rounded-xl" : "rounded-full"
               }`}
             >
@@ -97,7 +93,7 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
         <div className="lg:col-span-8 space-y-10">
           <Reveal>
             <div
-              className={`overflow-hidden border border-[#DCE7ED] bg-white shadow-sm ${radius}`}
+              className={`overflow-hidden border border-[#DCE3EE] bg-white shadow-sm ${radius}`}
             >
               <img
                 src={service.image}
@@ -109,24 +105,24 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
 
           <Reveal className="space-y-4">
             <h2
-              className={`text-2xl sm:text-3xl font-bold text-[#014E66] ${
+              className={`text-2xl sm:text-3xl font-bold text-[#0A224E] ${
                 design === "A" ? "font-editorial" : "font-extrabold"
               }`}
             >
               {service.title} for Your Loved One
             </h2>
-            <p className="text-base text-[#50485B] leading-relaxed">
+            <p className="text-base text-[#4A5568] leading-relaxed">
               {service.summary}
             </p>
             <div
-              className={`border border-[#DCE7ED] bg-[#F4F9FB] p-5 ${
+              className={`border border-[#DCE3EE] bg-[#F3F6FA] p-5 ${
                 design === "A" ? "rounded-xl" : "rounded-2xl"
               }`}
             >
-              <p className="text-xs font-bold uppercase tracking-wider text-[#0083A9]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#1A3E7A]">
                 Who This Service Is Ideal For
               </p>
-              <p className="text-sm text-[#1B2A34] mt-1.5 font-medium">
+              <p className="text-sm text-[#0F1D36] mt-1.5 font-medium">
                 {service.idealFor}
               </p>
             </div>
@@ -135,7 +131,7 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
           {/* "We are here to help when you need us" block from WordPress template */}
           <Reveal className="space-y-4">
             <h3
-              className={`text-xl sm:text-2xl font-bold text-[#014E66] ${
+              className={`text-xl sm:text-2xl font-bold text-[#0A224E] ${
                 design === "A" ? "font-editorial" : ""
               }`}
             >
@@ -145,12 +141,12 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
               {AGENCY_ASSURANCES.map((item) => (
                 <div
                   key={item}
-                  className={`flex items-center gap-3 border border-[#DCE7ED] bg-white p-4 ${
+                  className={`flex items-center gap-3 border border-[#DCE3EE] bg-white p-4 ${
                     design === "A" ? "rounded-xl" : "rounded-2xl"
                   }`}
                 >
-                  <CheckCircle2 className="w-5 h-5 text-[#0083A9] shrink-0" />
-                  <span className="text-sm font-semibold text-[#1B2A34]">
+                  <CheckCircle2 className="w-5 h-5 text-[#FF6A00] shrink-0" />
+                  <span className="text-sm font-semibold text-[#0F1D36]">
                     {item}
                   </span>
                 </div>
@@ -160,10 +156,10 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
 
           {/* "Providing [Service]" Checklist */}
           <Reveal
-            className={`border border-[#DCE7ED] bg-white p-6 sm:p-8 space-y-5 ${radius}`}
+            className={`border border-[#DCE3EE] bg-white p-6 sm:p-8 space-y-5 ${radius}`}
           >
             <h3
-              className={`text-xl sm:text-2xl font-bold text-[#014E66] ${
+              className={`text-xl sm:text-2xl font-bold text-[#0A224E] ${
                 design === "A" ? "font-editorial" : ""
               }`}
             >
@@ -173,9 +169,9 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
               {service.highlights.map((point) => (
                 <div
                   key={point}
-                  className="flex items-start gap-2.5 text-sm text-[#1B2A34]"
+                  className="flex items-start gap-2.5 text-sm text-[#0F1D36]"
                 >
-                  <Check className="w-4 h-4 text-[#FF7F32] mt-0.5 shrink-0" />
+                  <Check className="w-4 h-4 text-[#FF6A00] mt-0.5 shrink-0" />
                   <span>{point}</span>
                 </div>
               ))}
@@ -186,9 +182,9 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
         {/* Right Sticky WordPress Sidebar */}
         <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
           <div
-            className={`border border-[#DCE7ED] bg-white p-6 shadow-sm ${radius}`}
+            className={`border border-[#DCE3EE] bg-white p-6 shadow-sm ${radius}`}
           >
-            <h3 className="text-sm font-bold uppercase tracking-wider text-[#014E66] mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-[#0A224E] mb-4">
               Care Services
             </h3>
             <ul className="space-y-1.5">
@@ -200,8 +196,8 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
                       href={`/services/${item.slug}`}
                       className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm transition-colors ${
                         isCurrent
-                          ? "bg-[#014E66] text-white font-semibold"
-                          : "text-[#1B2A34] hover:bg-[#F4F9FB] hover:text-[#0083A9]"
+                          ? "bg-[#0A224E] text-white font-semibold"
+                          : "text-[#0F1D36] hover:bg-[#F3F6FA] hover:text-[#1A3E7A]"
                       }`}
                     >
                       <span>{item.title}</span>
@@ -213,8 +209,8 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
             </ul>
           </div>
 
-          <div className={`bg-[#014E66] text-white p-7 space-y-4 ${radius}`}>
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#7FE6EE]">
+          <div className={`bg-[#0A224E] text-white p-7 space-y-4 ${radius}`}>
+            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#FFA95E]">
               <ShieldCheck className="w-4 h-4" />
               24/7 Care Coordinators
             </div>
@@ -226,25 +222,25 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
               Have Questions?
             </h3>
             <p className="text-sm text-white/85 leading-relaxed">
-              Your local Homewood care coordination team is ready to answer
-              questions and design a personalized care schedule that fits your
-              loved one.
+              Our Chicago headquarters and Homewood branch care coordinators are
+              ready to answer questions and design a personalized care schedule
+              that fits your loved one.
             </p>
             <div className="space-y-2.5 pt-2">
               <a
                 href={SITE_CONFIG.contact.phoneHref}
-                className={`w-full inline-flex items-center justify-center gap-2 bg-white text-[#014E66] hover:bg-[#F4F9FB] px-4 py-3 text-sm font-bold transition-colors ${
+                className={`w-full inline-flex items-center justify-center gap-2 bg-white text-[#0A224E] hover:bg-[#F3F6FA] px-4 py-3 text-sm font-bold transition-colors ${
                   design === "A" ? "rounded-xl" : "rounded-full"
                 }`}
               >
-                <Phone className="w-4 h-4 text-[#FF7F32]" />
+                <Phone className="w-4 h-4 text-[#FF6A00]" />
                 Call {SITE_CONFIG.contact.phone}
               </a>
               <Link
                 href={`/contact?mode=appointment&service=${encodeURIComponent(
                   service.title
                 )}`}
-                className={`w-full inline-flex items-center justify-center gap-2 bg-[#FF7F32] hover:bg-[#E06319] px-4 py-3 text-sm font-bold text-white transition-colors ${
+                className={`w-full inline-flex items-center justify-center gap-2 bg-[#FF6A00] hover:bg-[#D95200] px-4 py-3 text-sm font-bold text-white transition-colors ${
                   design === "A" ? "rounded-xl" : "rounded-full"
                 }`}
               >

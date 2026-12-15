@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --a1-deep-teal: #014e66;
-  --a1-teal: #0083a9;
-  --a1-aqua: #00c1cf;
-  --a1-orange: #ff7f32;
-  --a1-orange-deep: #e06319;
-  --a1-ink: #1b2a34;
-  --a1-muted: #50485b;
-  --a1-ice: #f4f9fb;
-  --a1-warm: #fff7f2;
+  --a1-deep-navy: #0a224e;
+  --a1-navy: #1a3e7a;
+  --a1-gold: #e59f10;
+  --a1-orange: #ff6a00;
+  --a1-orange-deep: #d95200;
+  --a1-ink: #0f1d36;
+  --a1-muted: #4a5568;
+  --a1-ice: #f3f6fa;
+  --a1-warm: #fff6ee;
   --font-serif-editorial: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --font-sans-clean: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }

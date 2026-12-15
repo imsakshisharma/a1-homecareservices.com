@@ -72,14 +72,14 @@ export function TestimonialsSlider() {
                 }`}
               >
                 <div>
-                  <Quote className="w-6 h-6 text-[#FF7F32] mb-3 opacity-90" />
+                  <Quote className="w-6 h-6 text-[#FF6A00] mb-3 opacity-90" />
                   <p className="text-sm text-white/95 leading-relaxed">
                     &ldquo;{t.quote}&rdquo;
                   </p>
                 </div>
                 <footer className="mt-5 pt-4 border-t border-white/15">
                   <p className="font-semibold text-white">{t.author}</p>
-                  <p className="text-xs text-[#7FE6EE]">
+                  <p className="text-xs text-[#FFA95E]">
                     {t.relation}, {t.location}
                   </p>
                 </footer>
@@ -107,8 +107,8 @@ export function TestimonialsSlider() {
                 onClick={() => setCurrentIndex(idx)}
                 className={`h-2.5 rounded-full transition-all cursor-pointer ${
                   active
-                    ? "w-8 bg-[#FF7F32]"
-                    : "w-2.5 bg-white/30 hover:bg-[#7FE6EE]"
+                    ? "w-8 bg-[#FF6A00]"
+                    : "w-2.5 bg-white/30 hover:bg-[#FFA95E]"
                 }`}
               />
             );
@@ -120,7 +120,7 @@ export function TestimonialsSlider() {
             type="button"
             onClick={handlePrev}
             aria-label="Previous testimonial"
-            className={`w-10 h-10 flex items-center justify-center border border-white/25 bg-white/10 text-white hover:bg-[#FF7F32] hover:border-[#FF7F32] transition-colors cursor-pointer ${
+            className={`w-10 h-10 flex items-center justify-center border border-white/25 bg-white/10 text-white hover:bg-[#FF6A00] hover:border-[#FF6A00] transition-colors cursor-pointer ${
               design === "A" ? "rounded-lg" : "rounded-full"
             }`}
           >
@@ -130,7 +130,7 @@ export function TestimonialsSlider() {
             type="button"
             onClick={handleNext}
             aria-label="Next testimonial"
-            className={`w-10 h-10 flex items-center justify-center border border-white/25 bg-white/10 text-white hover:bg-[#FF7F32] hover:border-[#FF7F32] transition-colors cursor-pointer ${
+            className={`w-10 h-10 flex items-center justify-center border border-white/25 bg-white/10 text-white hover:bg-[#FF6A00] hover:border-[#FF6A00] transition-colors cursor-pointer ${
               design === "A" ? "rounded-lg" : "rounded-full"
             }`}
           >

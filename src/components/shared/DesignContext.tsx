@@ -15,7 +15,7 @@ interface DesignContextValue {
 const DesignContext = createContext<DesignContextValue | undefined>(undefined);
 
 export function DesignProvider({ children }: { children: React.ReactNode }) {
-  const [design, setDesignState] = useState<DesignMode>("A");
+  const [design, setDesignState] = useState<DesignMode>("B");
   const [largeText, setLargeText] = useState(false);
 
   useEffect(() => {
@@ -23,10 +23,10 @@ export function DesignProvider({ children }: { children: React.ReactNode }) {
     const paramDesign = params.get("design")?.toUpperCase();
     if (paramDesign === "A" || paramDesign === "B") {
       setDesignState(paramDesign);
-      window.localStorage.setItem("a1_design_mode", paramDesign);
+      window.localStorage.setItem("a1_design_mode_v2", paramDesign);
       return;
     }
-    const saved = window.localStorage.getItem("a1_design_mode");
+    const saved = window.localStorage.getItem("a1_design_mode_v2");
     if (saved === "A" || saved === "B") {
       setDesignState(saved);
     }
@@ -35,7 +35,7 @@ export function DesignProvider({ children }: { children: React.ReactNode }) {
   const setDesign = (mode: DesignMode) => {
     setDesignState(mode);
     if (typeof window !== "undefined") {
-      window.localStorage.setItem("a1_design_mode", mode);
+      window.localStorage.setItem("a1_design_mode_v2", mode);
     }
   };
 

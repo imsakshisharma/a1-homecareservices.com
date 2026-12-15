@@ -9,7 +9,7 @@ export async function POST(request: Request) {
     const fullName = String(body.fullName ?? "").trim();
     const phone = String(body.phone ?? "").trim();
     const email = String(body.email ?? "").trim();
-    const preferredOffice = String(body.preferredOffice ?? "Homewood Headquarters").trim();
+    const preferredOffice = String(body.preferredOffice ?? "Chicago Headquarters").trim();
     const serviceInterest = String(body.serviceInterest ?? "").trim();
     const preferredDate = String(body.preferredDate ?? "").trim();
     const preferredTime = String(body.preferredTime ?? "").trim();

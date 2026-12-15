@@ -97,8 +97,8 @@ export function EmploymentApplicationForm({
   const cardRadius = variant === "v1" ? "rounded-xl" : "rounded-2xl";
   const inputBase =
     variant === "v1"
-      ? "w-full rounded-lg border border-[#CBD8E0] bg-white px-3.5 py-2.5 text-sm text-[#1B2A34] placeholder:text-[#7A8B95] focus:border-[#0083A9] focus:outline-none focus:ring-2 focus:ring-[#0083A9]/20"
-      : "w-full rounded-xl border border-[#D4E2E8] bg-[#FBFDFF] px-4 py-3 text-sm text-[#1B2A34] placeholder:text-[#7A8B95] focus:border-[#0083A9] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#00C1CF]/25";
+      ? "w-full rounded-lg border border-[#C6D2E4] bg-white px-3.5 py-2.5 text-sm text-[#0F1D36] placeholder:text-[#6B7A90] focus:border-[#1A3E7A] focus:outline-none focus:ring-2 focus:ring-[#1A3E7A]/20"
+      : "w-full rounded-xl border border-[#D3DCEB] bg-[#FAFBFD] px-4 py-3 text-sm text-[#0F1D36] placeholder:text-[#6B7A90] focus:border-[#1A3E7A] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#FF6A00]/25";
 
   const addHistoryRow = () => {
     setHistory((prev) => [
@@ -214,54 +214,54 @@ export function EmploymentApplicationForm({
     const preview = submittedData.adminNotificationPreview;
     return (
       <div
-        className={`${cardRadius} border border-[#0083A9]/30 bg-[#F4F9FB] p-6 sm:p-8 shadow-sm`}
+        className={`${cardRadius} border border-[#1A3E7A]/30 bg-[#F3F6FA] p-6 sm:p-8 shadow-sm`}
       >
         <div className="flex items-start gap-4">
-          <div className="w-12 h-12 rounded-full bg-[#0083A9] text-white flex items-center justify-center shrink-0">
+          <div className="w-12 h-12 rounded-full bg-[#0A224E] text-white flex items-center justify-center shrink-0">
             <CheckCircle2 className="w-6 h-6" />
           </div>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#0083A9]">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#1A3E7A]">
               Application Received
             </p>
-            <h3 className="text-2xl font-bold text-[#014E66] mt-1">
+            <h3 className="text-2xl font-bold text-[#0A224E] mt-1">
               Thank You for Applying to A1 Home Care Services
             </h3>
-            <p className="text-sm text-[#50485B] mt-2">
+            <p className="text-sm text-[#4A5568] mt-2">
               Reference ID:{" "}
-              <strong className="text-[#014E66]">
+              <strong className="text-[#0A224E]">
                 {submittedData.applicationId}
               </strong>
-              . Our Homewood hiring coordinator reviews applications within 1 to 2
-              business days.
+              . Our Chicagoland hiring coordinator reviews applications within 1
+              to 2 business days.
             </p>
           </div>
         </div>
 
-        <div className="mt-6 rounded-xl border border-[#CBD8E0] bg-white p-5">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF7F32]">
+        <div className="mt-6 rounded-xl border border-[#C6D2E4] bg-white p-5">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF6A00]">
             <Mail className="w-4 h-4" />
             Automated Admin Email Notification Preview (SOW Deliverable)
           </div>
-          <div className="mt-3 space-y-1.5 text-sm text-[#1B2A34]">
+          <div className="mt-3 space-y-1.5 text-sm text-[#0F1D36]">
             <p>
-              <span className="font-semibold text-[#50485B]">To:</span> {preview.to}
+              <span className="font-semibold text-[#4A5568]">To:</span> {preview.to}
             </p>
             <p>
-              <span className="font-semibold text-[#50485B]">Subject:</span>{" "}
+              <span className="font-semibold text-[#4A5568]">Subject:</span>{" "}
               {preview.subject}
             </p>
             <p>
-              <span className="font-semibold text-[#50485B]">Applicant:</span>{" "}
+              <span className="font-semibold text-[#4A5568]">Applicant:</span>{" "}
               {preview.applicantSummary.name} ({preview.applicantSummary.phone},{" "}
               {preview.applicantSummary.email})
             </p>
             <p>
-              <span className="font-semibold text-[#50485B]">Role & Shift:</span>{" "}
+              <span className="font-semibold text-[#4A5568]">Role & Shift:</span>{" "}
               {preview.applicantSummary.position} / {preview.applicantSummary.availability}
             </p>
             <p>
-              <span className="font-semibold text-[#50485B]">Attached Files:</span>{" "}
+              <span className="font-semibold text-[#4A5568]">Attached Files:</span>{" "}
               {preview.applicantSummary.documents
                 .map((doc) => `${doc.name} (${doc.sizeKb} KB)`)
                 .join(", ")}
@@ -275,7 +275,7 @@ export function EmploymentApplicationForm({
             setSubmittedData(null);
             setErrors({});
           }}
-          className="mt-6 inline-flex items-center gap-2 rounded-lg bg-[#014E66] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#0083A9] transition-colors"
+          className="mt-6 inline-flex items-center gap-2 rounded-lg bg-[#0A224E] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1A3E7A] transition-colors"
         >
           Submit Another Application
         </button>
@@ -287,16 +287,16 @@ export function EmploymentApplicationForm({
     <form
       onSubmit={handleSubmit}
       noValidate
-      className={`${cardRadius} border border-[#D4E2E8] bg-white p-6 sm:p-8 shadow-sm space-y-8`}
+      className={`${cardRadius} border border-[#D3DCEB] bg-white p-6 sm:p-8 shadow-sm space-y-8`}
     >
-      <div className="border-b border-[#E6EEF2] pb-5">
-        <span className="inline-block rounded-full bg-[#FFF7F2] border border-[#FF7F32]/30 px-3 py-1 text-xs font-semibold text-[#E06319]">
+      <div className="border-b border-[#EAEFF6] pb-5">
+        <span className="inline-block rounded-full bg-[#FFF6EE] border border-[#FF6A00]/30 px-3 py-1 text-xs font-semibold text-[#D95200]">
           Online Employment Application
         </span>
-        <h3 className="text-2xl font-bold text-[#014E66] mt-3">
+        <h3 className="text-2xl font-bold text-[#0A224E] mt-3">
           Apply to Join Our Caregiving Team
         </h3>
-        <p className="text-sm text-[#50485B] mt-1">
+        <p className="text-sm text-[#4A5568] mt-1">
           Complete all required sections below. Fields marked with * are required.
         </p>
       </div>
@@ -310,8 +310,8 @@ export function EmploymentApplicationForm({
 
       {/* 1. Personal Details */}
       <fieldset className="space-y-4">
-        <legend className="text-base font-bold text-[#014E66] flex items-center gap-2">
-          <span className="w-6 h-6 rounded-full bg-[#014E66] text-white text-xs flex items-center justify-center">
+        <legend className="text-base font-bold text-[#0A224E] flex items-center gap-2">
+          <span className="w-6 h-6 rounded-full bg-[#0A224E] text-white text-xs flex items-center justify-center">
             1
           </span>
           Applicant Personal Details
@@ -319,7 +319,7 @@ export function EmploymentApplicationForm({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               First Name *
             </label>
             <input
@@ -335,7 +335,7 @@ export function EmploymentApplicationForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Last Name *
             </label>
             <input
@@ -351,7 +351,7 @@ export function EmploymentApplicationForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Email Address *
             </label>
             <input
@@ -367,7 +367,7 @@ export function EmploymentApplicationForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Phone Number *
             </label>
             <input
@@ -385,7 +385,7 @@ export function EmploymentApplicationForm({
 
         <div className="grid grid-cols-1 sm:grid-cols-6 gap-4">
           <div className="sm:col-span-3">
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Street Address *
             </label>
             <input
@@ -401,14 +401,14 @@ export function EmploymentApplicationForm({
           </div>
 
           <div className="sm:col-span-1">
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               City *
             </label>
             <input
               type="text"
               value={city}
               onChange={(e) => setCity(e.target.value)}
-              placeholder="Homewood"
+              placeholder="Chicago"
               className={inputBase}
             />
             {errors.city && (
@@ -417,7 +417,7 @@ export function EmploymentApplicationForm({
           </div>
 
           <div className="sm:col-span-1">
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               State
             </label>
             <input
@@ -429,14 +429,14 @@ export function EmploymentApplicationForm({
           </div>
 
           <div className="sm:col-span-1">
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               ZIP *
             </label>
             <input
               type="text"
               value={zipCode}
               onChange={(e) => setZipCode(e.target.value)}
-              placeholder="60430"
+              placeholder="60601"
               className={inputBase}
             />
             {errors.zipCode && (
@@ -447,9 +447,9 @@ export function EmploymentApplicationForm({
       </fieldset>
 
       {/* 2. Role, Availability & Qualifications */}
-      <fieldset className="space-y-4 pt-4 border-t border-[#E6EEF2]">
-        <legend className="text-base font-bold text-[#014E66] flex items-center gap-2">
-          <span className="w-6 h-6 rounded-full bg-[#014E66] text-white text-xs flex items-center justify-center">
+      <fieldset className="space-y-4 pt-4 border-t border-[#EAEFF6]">
+        <legend className="text-base font-bold text-[#0A224E] flex items-center gap-2">
+          <span className="w-6 h-6 rounded-full bg-[#0A224E] text-white text-xs flex items-center justify-center">
             2
           </span>
           Role Preferences & Qualifications
@@ -457,7 +457,7 @@ export function EmploymentApplicationForm({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Position Applying For *
             </label>
             <select
@@ -477,7 +477,7 @@ export function EmploymentApplicationForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Shift Availability *
             </label>
             <select
@@ -499,7 +499,7 @@ export function EmploymentApplicationForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Preferred Office Base
             </label>
             <select
@@ -516,7 +516,7 @@ export function EmploymentApplicationForm({
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Caregiving Experience
             </label>
             <select
@@ -533,7 +533,7 @@ export function EmploymentApplicationForm({
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+          <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
             CNA / HHA / CPR Certification Number (Optional)
           </label>
           <input
@@ -546,12 +546,12 @@ export function EmploymentApplicationForm({
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-          <label className="flex items-start gap-2.5 rounded-lg border border-[#E6EEF2] bg-[#F4F9FB] p-3 text-xs text-[#1B2A34] cursor-pointer">
+          <label className="flex items-start gap-2.5 rounded-lg border border-[#EAEFF6] bg-[#F3F6FA] p-3 text-xs text-[#0F1D36] cursor-pointer">
             <input
               type="checkbox"
               checked={workAuthorized}
               onChange={(e) => setWorkAuthorized(e.target.checked)}
-              className="mt-0.5 h-4 w-4 rounded border-[#CBD8E0] text-[#0083A9] focus:ring-[#0083A9]"
+              className="mt-0.5 h-4 w-4 rounded border-[#C6D2E4] text-[#FF6A00] focus:ring-[#1A3E7A]"
             />
             <span>
               I am legally authorized to work in the United States and willing to
@@ -559,16 +559,16 @@ export function EmploymentApplicationForm({
             </span>
           </label>
 
-          <label className="flex items-start gap-2.5 rounded-lg border border-[#E6EEF2] bg-[#F4F9FB] p-3 text-xs text-[#1B2A34] cursor-pointer">
+          <label className="flex items-start gap-2.5 rounded-lg border border-[#EAEFF6] bg-[#F3F6FA] p-3 text-xs text-[#0F1D36] cursor-pointer">
             <input
               type="checkbox"
               checked={hasReliableTransport}
               onChange={(e) => setHasReliableTransport(e.target.checked)}
-              className="mt-0.5 h-4 w-4 rounded border-[#CBD8E0] text-[#0083A9] focus:ring-[#0083A9]"
+              className="mt-0.5 h-4 w-4 rounded border-[#C6D2E4] text-[#FF6A00] focus:ring-[#1A3E7A]"
             />
             <span>
               I have a valid driver&apos;s license and reliable personal
-              transportation for South Chicagoland visits.
+              transportation for Chicagoland client visits.
             </span>
           </label>
         </div>
@@ -578,10 +578,10 @@ export function EmploymentApplicationForm({
       </fieldset>
 
       {/* 3. Employment History */}
-      <fieldset className="space-y-4 pt-4 border-t border-[#E6EEF2]">
+      <fieldset className="space-y-4 pt-4 border-t border-[#EAEFF6]">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <legend className="text-base font-bold text-[#014E66] flex items-center gap-2">
-            <span className="w-6 h-6 rounded-full bg-[#014E66] text-white text-xs flex items-center justify-center">
+          <legend className="text-base font-bold text-[#0A224E] flex items-center gap-2">
+            <span className="w-6 h-6 rounded-full bg-[#0A224E] text-white text-xs flex items-center justify-center">
               3
             </span>
             Employment History
@@ -589,7 +589,7 @@ export function EmploymentApplicationForm({
           <button
             type="button"
             onClick={addHistoryRow}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[#0083A9]/30 bg-[#F4F9FB] px-3 py-1.5 text-xs font-semibold text-[#0083A9] hover:bg-[#0083A9] hover:text-white transition-colors"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#1A3E7A]/30 bg-[#F3F6FA] px-3 py-1.5 text-xs font-semibold text-[#1A3E7A] hover:bg-[#0A224E] hover:text-white transition-colors"
           >
             <Plus className="w-3.5 h-3.5" />
             Add Another Employer
@@ -600,10 +600,10 @@ export function EmploymentApplicationForm({
           {history.map((row, index) => (
             <div
               key={index}
-              className="rounded-xl border border-[#E6EEF2] bg-[#F9FCFD] p-4 space-y-3"
+              className="rounded-xl border border-[#EAEFF6] bg-[#FAFBFD] p-4 space-y-3"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#50485B]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#4A5568]">
                   Employer #{index + 1}
                 </span>
                 {history.length > 1 && (
@@ -672,7 +672,7 @@ export function EmploymentApplicationForm({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Professional Reference Name
             </label>
             <input
@@ -684,7 +684,7 @@ export function EmploymentApplicationForm({
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+            <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
               Reference Phone Number
             </label>
             <input
@@ -699,25 +699,25 @@ export function EmploymentApplicationForm({
       </fieldset>
 
       {/* 4. Document & Resume Uploads */}
-      <fieldset className="space-y-4 pt-4 border-t border-[#E6EEF2]">
-        <legend className="text-base font-bold text-[#014E66] flex items-center gap-2">
-          <span className="w-6 h-6 rounded-full bg-[#014E66] text-white text-xs flex items-center justify-center">
+      <fieldset className="space-y-4 pt-4 border-t border-[#EAEFF6]">
+        <legend className="text-base font-bold text-[#0A224E] flex items-center gap-2">
+          <span className="w-6 h-6 rounded-full bg-[#0A224E] text-white text-xs flex items-center justify-center">
             4
           </span>
           Resume & Certification Upload
         </legend>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-dashed border-[#0083A9]/50 bg-[#F4F9FB] p-4">
-            <label className="block text-xs font-semibold text-[#014E66] mb-2">
+          <div className="rounded-xl border border-dashed border-[#1A3E7A]/40 bg-[#F3F6FA] p-4">
+            <label className="block text-xs font-semibold text-[#0A224E] mb-2">
               Resume / Work History Document *
             </label>
-            <label className="flex flex-col items-center justify-center gap-2 rounded-lg bg-white border border-[#D4E2E8] p-4 text-center cursor-pointer hover:border-[#0083A9] transition-colors">
-              <Upload className="w-5 h-5 text-[#0083A9]" />
-              <span className="text-xs font-medium text-[#1B2A34]">
+            <label className="flex flex-col items-center justify-center gap-2 rounded-lg bg-white border border-[#D3DCEB] p-4 text-center cursor-pointer hover:border-[#1A3E7A] transition-colors">
+              <Upload className="w-5 h-5 text-[#1A3E7A]" />
+              <span className="text-xs font-medium text-[#0F1D36]">
                 {resumeFile ? resumeFile.name : "Choose PDF, DOC, DOCX, or Image"}
               </span>
-              <span className="text-[11px] text-[#50485B]">Max file size: 5 MB</span>
+              <span className="text-[11px] text-[#4A5568]">Max file size: 5 MB</span>
               <input
                 type="file"
                 accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
@@ -726,7 +726,7 @@ export function EmploymentApplicationForm({
               />
             </label>
             {resumeFile && (
-              <div className="mt-2 flex items-center justify-between text-xs text-[#0083A9] font-medium">
+              <div className="mt-2 flex items-center justify-between text-xs text-[#1A3E7A] font-medium">
                 <span className="inline-flex items-center gap-1 truncate">
                   <FileText className="w-3.5 h-3.5 shrink-0" />
                   {resumeFile.name}
@@ -745,16 +745,16 @@ export function EmploymentApplicationForm({
             )}
           </div>
 
-          <div className="rounded-xl border border-dashed border-[#CBD8E0] bg-[#FAFBFD] p-4">
-            <label className="block text-xs font-semibold text-[#014E66] mb-2">
+          <div className="rounded-xl border border-dashed border-[#C6D2E4] bg-[#FAFBFD] p-4">
+            <label className="block text-xs font-semibold text-[#0A224E] mb-2">
               CNA / CPR / ID Certification (Optional)
             </label>
-            <label className="flex flex-col items-center justify-center gap-2 rounded-lg bg-white border border-[#D4E2E8] p-4 text-center cursor-pointer hover:border-[#0083A9] transition-colors">
-              <Upload className="w-5 h-5 text-[#FF7F32]" />
-              <span className="text-xs font-medium text-[#1B2A34]">
+            <label className="flex flex-col items-center justify-center gap-2 rounded-lg bg-white border border-[#D3DCEB] p-4 text-center cursor-pointer hover:border-[#1A3E7A] transition-colors">
+              <Upload className="w-5 h-5 text-[#FF6A00]" />
+              <span className="text-xs font-medium text-[#0F1D36]">
                 {certFile ? certFile.name : "Upload supporting certificate"}
               </span>
-              <span className="text-[11px] text-[#50485B]">PDF, JPG, PNG up to 5 MB</span>
+              <span className="text-[11px] text-[#4A5568]">PDF, JPG, PNG up to 5 MB</span>
               <input
                 type="file"
                 accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
@@ -763,7 +763,7 @@ export function EmploymentApplicationForm({
               />
             </label>
             {certFile && (
-              <div className="mt-2 flex items-center justify-between text-xs text-[#0083A9] font-medium">
+              <div className="mt-2 flex items-center justify-between text-xs text-[#1A3E7A] font-medium">
                 <span className="inline-flex items-center gap-1 truncate">
                   <FileText className="w-3.5 h-3.5 shrink-0" />
                   {certFile.name}
@@ -787,9 +787,9 @@ export function EmploymentApplicationForm({
       </fieldset>
 
       {/* 5. Statement & Consent */}
-      <fieldset className="space-y-4 pt-4 border-t border-[#E6EEF2]">
+      <fieldset className="space-y-4 pt-4 border-t border-[#EAEFF6]">
         <div>
-          <label className="block text-xs font-semibold text-[#1B2A34] mb-1.5">
+          <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
             Why do you enjoy caring for seniors? (Optional)
           </label>
           <textarea
@@ -801,12 +801,12 @@ export function EmploymentApplicationForm({
           />
         </div>
 
-        <label className="flex items-start gap-2.5 text-xs text-[#50485B] cursor-pointer">
+        <label className="flex items-start gap-2.5 text-xs text-[#4A5568] cursor-pointer">
           <input
             type="checkbox"
             checked={consentAccepted}
             onChange={(e) => setConsentAccepted(e.target.checked)}
-            className="mt-0.5 h-4 w-4 rounded border-[#CBD8E0] text-[#0083A9] focus:ring-[#0083A9]"
+            className="mt-0.5 h-4 w-4 rounded border-[#C6D2E4] text-[#FF6A00] focus:ring-[#1A3E7A]"
           />
           <span>
             I certify that all information provided in this employment application
@@ -820,14 +820,14 @@ export function EmploymentApplicationForm({
       </fieldset>
 
       <div className="pt-2 flex flex-wrap items-center justify-between gap-4">
-        <p className="text-xs text-[#50485B]">
+        <p className="text-xs text-[#4A5568]">
           Submissions route directly to{" "}
-          <strong className="text-[#014E66]">Info@a1-homecareservices.com</strong>
+          <strong className="text-[#0A224E]">Info@a1-homecareservices.com</strong>
         </p>
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex items-center gap-2 rounded-xl bg-[#FF7F32] hover:bg-[#E06319] disabled:opacity-60 px-6 py-3.5 text-sm font-bold text-white shadow-sm transition-colors cursor-pointer"
+          className="inline-flex items-center gap-2 rounded-xl bg-[#FF6A00] hover:bg-[#D95200] disabled:opacity-60 px-6 py-3.5 text-sm font-bold text-white shadow-sm transition-colors cursor-pointer"
         >
           <Send className="w-4 h-4" />
           {submitting ? "Submitting Application..." : "Submit Employment Application"}

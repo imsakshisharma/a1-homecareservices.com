@@ -5,11 +5,11 @@ interface FooterCreditProps {
 }
 
 export function FooterCredit({ tone = "dark" }: FooterCreditProps) {
-  const textClass = tone === "dark" ? "text-white/80" : "text-[#50485B]";
+  const textClass = tone === "dark" ? "text-white/80" : "text-[#4A5568]";
   const linkClass =
     tone === "dark"
-      ? "text-[#FF9E64] hover:text-white underline underline-offset-4 font-semibold"
-      : "text-[#0083A9] hover:text-[#FF7F32] underline underline-offset-4 font-semibold";
+      ? "text-[#FF9A4D] hover:text-white underline underline-offset-4 font-semibold"
+      : "text-[#1A3E7A] hover:text-[#FF6A00] underline underline-offset-4 font-semibold";
 
   return (
     <p className={`text-sm ${textClass}`}>
