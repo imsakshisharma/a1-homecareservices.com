@@ -212,7 +212,7 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
           <div className={`bg-[#0A224E] text-white p-7 space-y-4 ${radius}`}>
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#FFA95E]">
               <ShieldCheck className="w-4 h-4" />
-              24/7 Care Coordinators
+              Dedicated Care Coordinators
             </div>
             <h3
               className={`text-2xl font-bold ${
@@ -222,9 +222,9 @@ export function ServiceDetailView({ service }: ServiceDetailViewProps) {
               Have Questions?
             </h3>
             <p className="text-sm text-white/85 leading-relaxed">
-              Our Chicago headquarters and Homewood branch care coordinators are
-              ready to answer questions and design a personalized care schedule
-              that fits your loved one.
+              Our Chicago and Homewood care coordinators are ready to answer
+              questions and design a personalized care schedule that fits your
+              loved one.
             </p>
             <div className="space-y-2.5 pt-2">
               <a

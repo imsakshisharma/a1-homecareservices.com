@@ -5,7 +5,7 @@ import { DesignProvider } from "@/components/shared/DesignContext";
 export const metadata: Metadata = {
   title: "A1 Home Care Services | Compassion, Care, Community",
   description:
-    "Compassionate non-medical in-home senior care headquartered in Chicago with a branch office in Homewood, serving Greater Chicagoland.",
+    "Trusted non-medical in-home senior care in the Chicagoland and surrounding suburbs, with offices in Chicago and Homewood.",
   icons: {
     icon: "/images/brand/logo-mark.png",
   },

@@ -26,12 +26,14 @@ interface InquiryAppointmentFormProps {
   variant: "v1" | "v2";
   defaultMode?: "appointment" | "general";
   defaultService?: string;
+  defaultOffice?: string;
 }
 
 export function InquiryAppointmentForm({
   variant,
   defaultMode = "appointment",
   defaultService = SERVICES[0].title,
+  defaultOffice = OFFICE_LOCATIONS[0].name,
 }: InquiryAppointmentFormProps) {
   const [inquiryType, setInquiryType] = useState<"appointment" | "general">(
     defaultMode
@@ -39,9 +41,7 @@ export function InquiryAppointmentForm({
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
-  const [preferredOffice, setPreferredOffice] = useState(
-    OFFICE_LOCATIONS[0].name
-  );
+  const [preferredOffice, setPreferredOffice] = useState(defaultOffice);
   const [serviceInterest, setServiceInterest] = useState(defaultService);
   const [recipientRelation, setRecipientRelation] = useState(
     "For My Parent / Mother / Father"

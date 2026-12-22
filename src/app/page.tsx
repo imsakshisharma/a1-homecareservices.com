@@ -36,7 +36,9 @@ export default function HomePage() {
   const handleQuickStart = (e: React.FormEvent) => {
     e.preventDefault();
     router.push(
-      `/contact?mode=appointment&service=${encodeURIComponent(selectedService)}`
+      `/contact?mode=appointment&service=${encodeURIComponent(
+        selectedService
+      )}&office=${encodeURIComponent(selectedOffice)}`
     );
   };
 
@@ -53,9 +55,10 @@ export default function HomePage() {
               </h1>
 
               <p className="text-lg text-[#4A5568] leading-relaxed max-w-xl">
-                For over 30 years, A1 Home Care Services has helped older adults
-                remain safe, comfortable, and independent in the homes they love
-                through attentive, person-centered non-medical care.
+                Trusted home care in the Chicagoland and surrounding suburbs,
+                helping older adults remain safe, comfortable, and independent
+                in the homes they love through attentive, person-centered
+                non-medical care.
               </p>
 
               <div className="flex flex-wrap items-center gap-3.5 pt-2">
@@ -93,10 +96,10 @@ export default function HomePage() {
                 </div>
                 <div>
                   <p className="font-editorial text-2xl font-bold text-[#FF6A00]">
-                    {SITE_CONFIG.yearsExperience}
+                    {SITE_CONFIG.serviceCoverage}
                   </p>
                   <p className="text-xs text-[#4A5568] mt-0.5">
-                    Serving local families
+                    Local Chicagoland Offices
                   </p>
                 </div>
               </div>
@@ -137,7 +140,7 @@ export default function HomePage() {
               <div className="lg:col-span-6 space-y-6 animate-fade-up">
                 <div className="inline-flex items-center gap-2 rounded-full bg-[#0A224E] text-white px-4 py-1.5 text-xs font-semibold">
                   <Sparkles className="w-3.5 h-3.5 text-[#FF6A00]" />
-                  30+ Years of Trusted Illinois Home Care
+                  Trusted Chicagoland &amp; Suburban Home Care
                 </div>
 
                 <h1 className="text-4xl sm:text-5xl font-extrabold text-[#0A224E] leading-[1.1] tracking-tight">
@@ -261,8 +264,8 @@ export default function HomePage() {
                 Personalized Care Built Around Daily Comfort
               </h2>
               <p className="text-[#4A5568] mt-2.5 leading-relaxed">
-                Explore all 6 individualized home care services below or open
-                any card to read full details.
+                Explore our individualized home care services below or open any
+                card to read full details.
               </p>
             </div>
             <Link
@@ -557,7 +560,7 @@ export default function HomePage() {
                   design === "A" ? "font-editorial" : ""
                 }`}
               >
-                Chicago Headquarters &amp; Homewood Branch
+                Chicago &amp; Homewood Offices
               </h3>
               <div className="mt-4 space-y-2.5 text-sm text-[#0F1D36]">
                 {OFFICE_LOCATIONS.map((loc) => (
@@ -583,7 +586,7 @@ export default function HomePage() {
               </Link>
               <span className="inline-flex items-center gap-1.5 text-xs text-[#4A5568]">
                 <Clock className="w-4 h-4 text-[#FF6A00]" />
-                24/7 On-Call Support
+                Mon - Fri: 9:00 AM - 5:00 PM
               </span>
             </div>
           </div>

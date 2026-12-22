@@ -124,7 +124,7 @@ export async function POST(request: Request) {
           location: `${streetAddress}, ${city}, ${state || "IL"} ${zipCode}`,
           position,
           availability,
-          preferredOffice: preferredOffice || "Chicago Headquarters",
+          preferredOffice: preferredOffice || "Chicago",
           yearsExperience: yearsExperience || "Not specified",
           certificationNumber: certificationNumber || "None listed",
           hasReliableTransport,

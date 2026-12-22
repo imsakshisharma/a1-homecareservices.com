@@ -51,14 +51,14 @@ export default function AboutPage() {
                 About A1 Home Care Services
               </div>
               <h1 className="text-4xl sm:text-5xl font-extrabold text-[#0A224E] leading-[1.1] tracking-tight">
-                30+ Years Helping Illinois Seniors{" "}
+                Helping Chicagoland Seniors{" "}
                 <span className="text-[#FF6A00]">Thrive at Home</span>.
               </h1>
               <p className="text-lg text-[#4A5568] leading-relaxed">
-                Headquartered in Chicago with a branch office in Homewood, we
-                partner with families who want warm, dependable, one-on-one
-                support so aging parents stay confident and safe in familiar
-                surroundings.
+                With offices in Chicago and Homewood, we partner with families
+                across Chicagoland and the surrounding suburbs who want warm,
+                dependable, one-on-one support so aging parents stay confident
+                and safe in familiar surroundings.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -89,11 +89,11 @@ export default function AboutPage() {
 
               <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:left-6 sm:right-6 grid grid-cols-2 gap-3">
                 <div className="rounded-2xl bg-[#0A224E] text-white p-4 shadow-md">
-                  <p className="text-2xl font-extrabold">
-                    {SITE_CONFIG.yearsExperience}
+                  <p className="text-xl sm:text-2xl font-extrabold">
+                    {SITE_CONFIG.serviceCoverage}
                   </p>
                   <p className="text-xs text-[#FFA95E] mt-0.5">
-                    Serving Chicago &amp; Southland Families
+                    Trusted Home Care Across Chicagoland
                   </p>
                 </div>
                 <div className="rounded-2xl bg-[#FF6A00] text-white p-4 shadow-md">
@@ -146,7 +146,7 @@ export default function AboutPage() {
               {[
                 "No long-term contracts or rigid minimums",
                 "Local Chicago & Homewood care supervision",
-                "24/7 coordinator access when plans change",
+                "Responsive coordinator access when plans change",
                 "Consistent caregiver continuity and updates",
               ].map((item) => (
                 <div
@@ -265,11 +265,11 @@ export default function AboutPage() {
               Extraordinary Care, Every Single Day
             </h1>
             <p className="text-lg text-[#4A5568] leading-relaxed">
-              Headquartered in Chicago with a branch office in Homewood,
-              Illinois, A1 Home Care Services brings more than{" "}
-              {SITE_CONFIG.yearsExperience} of dedicated senior home care
-              experience to families who want their loved ones cared for at home
-              rather than in an institutional setting.
+              With offices in Chicago and Homewood, Illinois, A1 Home Care
+              Services provides trusted, compassionate senior home care across
+              Chicagoland and the surrounding suburbs for families who want their
+              loved ones cared for at home rather than in an institutional
+              setting.
             </p>
           </div>
           <div className="lg:col-span-5 animate-fade-up">
@@ -298,7 +298,7 @@ export default function AboutPage() {
           <p className="text-[#4A5568] leading-relaxed">
             We believe in transparent guidance with zero pressure and zero
             long-term lock-in contracts. Whether your family needs four hours of
-            companionship twice a week or 24-hour daily coverage, we stand
+            companionship twice a week or full daily support, we stand
             beside you as a steady, dependable partner.
           </p>
 

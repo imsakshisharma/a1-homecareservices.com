@@ -13,17 +13,22 @@ function ContactFormWithParams() {
   const searchParams = useSearchParams();
   const modeParam = searchParams.get("mode");
   const serviceParam = searchParams.get("service");
+  const officeParam = searchParams.get("office");
 
   const defaultMode = modeParam === "general" ? "general" : "appointment";
   const matchedService =
     SERVICES.find((s) => s.title === serviceParam)?.title || SERVICES[0].title;
+  const matchedOffice =
+    OFFICE_LOCATIONS.find((o) => o.name === officeParam)?.name ||
+    OFFICE_LOCATIONS[0].name;
 
   return (
     <InquiryAppointmentForm
-      key={`${defaultMode}-${matchedService}`}
+      key={`${defaultMode}-${matchedService}-${matchedOffice}`}
       variant={design === "A" ? "v1" : "v2"}
       defaultMode={defaultMode}
       defaultService={matchedService}
+      defaultOffice={matchedOffice}
     />
   );
 }

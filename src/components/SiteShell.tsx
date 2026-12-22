@@ -73,7 +73,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             </div>
             <div className="hidden md:flex items-center gap-1.5 text-white/85">
               <MapPin className="w-3.5 h-3.5 text-[#FF6A00]" />
-              <span>Chicago HQ &amp; Homewood Branch (920 175th St, Suite 6)</span>
+              <span>Chicago (10420 S. Ewing Ave) &amp; Homewood (920 175th St, Suite 6)</span>
             </div>
           </div>
         </div>
@@ -102,7 +102,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             </div>
             <div className="hidden md:flex items-center gap-1.5 text-[#0A224E] font-medium">
               <MapPin className="w-3.5 h-3.5 text-[#FF6A00]" />
-              <span>Chicago Headquarters &amp; Homewood Branch</span>
+              <span>Chicago &amp; Homewood</span>
             </div>
           </div>
         </div>
@@ -297,9 +297,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                 <BrandLogo variant="full" tone="light" className="h-12 w-auto" />
               </div>
               <p className="text-sm text-white/80 leading-relaxed">
-                Person-centered non-medical in-home care helping seniors across
-                Chicago, Homewood, and Greater Chicagoland stay safe, comfortable,
-                and independent.
+                Trusted home care in the Chicagoland and surrounding suburbs.
               </p>
               <div className="space-y-1.5 text-sm text-white/90">
                 <p>
@@ -382,8 +380,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             <div className="space-y-4">
               <BrandLogo variant="full" tone="light" className="h-16 w-auto" />
               <p className="text-sm text-[#4A5568] leading-relaxed">
-                Trusted non-medical senior care headquartered in Chicago with a
-                branch office in Homewood for over 30 years.
+                Trusted home care in the Chicagoland and surrounding suburbs.
               </p>
               <div className="space-y-1 text-sm text-[#0F1D36]">
                 <p>

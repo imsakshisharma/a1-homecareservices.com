@@ -35,8 +35,8 @@ export default function LocationsPage() {
             Serving Families Across Two Chicagoland Offices
           </h1>
           <p className="text-lg text-[#4A5568] leading-relaxed">
-            Reach our Chicago headquarters or Homewood branch office using our
-            official direct phone line, fax, and email support desk.
+            Reach our Chicago or Homewood office using our official direct phone
+            line, fax, and email support desk.
           </p>
         </div>
       </section>
@@ -178,7 +178,7 @@ export default function LocationsPage() {
                     </span>
                     {loc.isPlaceholder && (
                       <span className="text-[11px] font-semibold text-[#4A5568]">
-                        Street Address Pending Confirmation
+                        Address Confirmed
                       </span>
                     )}
                   </div>

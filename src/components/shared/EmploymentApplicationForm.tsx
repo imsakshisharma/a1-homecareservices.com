@@ -490,17 +490,14 @@ export function EmploymentApplicationForm({
                 Part-Time (Flexible Hours)
               </option>
               <option value="Evening & Weekend Shifts">
-                Evening & Weekend Shifts
-              </option>
-              <option value="Overnight / 24-Hour Rotation">
-                Overnight / 24-Hour Rotation
+                Evening &amp; Weekend Shifts
               </option>
             </select>
           </div>
 
           <div>
             <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
-              Preferred Office Base
+              Preferred Office
             </label>
             <select
               value={preferredOffice}
@@ -534,13 +531,13 @@ export function EmploymentApplicationForm({
 
         <div>
           <label className="block text-xs font-semibold text-[#0F1D36] mb-1.5">
-            CNA / HHA / CPR Certification Number (Optional)
+            CPR / First Aid / Caregiving Certification (Optional)
           </label>
           <input
             type="text"
             value={certificationNumber}
             onChange={(e) => setCertificationNumber(e.target.value)}
-            placeholder="IL CNA License # or Certification Details"
+            placeholder="CPR, First Aid, or Caregiving Certificate Details"
             className={inputBase}
           />
         </div>
@@ -747,7 +744,7 @@ export function EmploymentApplicationForm({
 
           <div className="rounded-xl border border-dashed border-[#C6D2E4] bg-[#FAFBFD] p-4">
             <label className="block text-xs font-semibold text-[#0A224E] mb-2">
-              CNA / CPR / ID Certification (Optional)
+              CPR / First Aid / ID Certification (Optional)
             </label>
             <label className="flex flex-col items-center justify-center gap-2 rounded-lg bg-white border border-[#D3DCEB] p-4 text-center cursor-pointer hover:border-[#1A3E7A] transition-colors">
               <Upload className="w-5 h-5 text-[#FF6A00]" />

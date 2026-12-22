@@ -47,7 +47,7 @@ export interface TestimonialItem {
 export const SITE_CONFIG = {
   brandName: "A1 Home Care Services",
   tagline: "You can't always be there. But we can.",
-  yearsExperience: "30+ Years",
+  serviceCoverage: "Chicago & Suburbs",
   satisfactionRate: "97%",
   applicantSelectivity: "1 in 25",
   logo: {
@@ -66,8 +66,8 @@ export const SITE_CONFIG = {
     warmSurface: "#FFF6EE",
   },
   contact: {
-    phone: "708-715-7440",
-    phoneHref: "tel:+17087157440",
+    phone: "708-879-2840",
+    phoneHref: "tel:+17088792840",
     fax: "708-365-2949",
     email: "Info@a1-homecareservices.com",
     emailHref: "mailto:Info@a1-homecareservices.com",
@@ -98,25 +98,6 @@ export const SERVICES: ServiceItem[] = [
     ],
     scheduleNote: "Flexible blocks starting at 4 hours per visit",
     image: "/images/hourly-care.jpg",
-  },
-  {
-    id: "daily-24-hour-care",
-    slug: "daily-home-care",
-    title: "Daily & 24-Hour Home Care",
-    shortLabel: "24-Hour Care",
-    tagline: "Continuous day-and-night presence for uninterrupted peace of mind.",
-    summary:
-      "When occasional visits are no longer enough, our daily and around-the-clock care teams provide steady, rotating coverage so your loved one is never left unattended. Every shift transitions smoothly with clear care notes shared across your care coordinator.",
-    idealFor: "Older adults needing continuous supervision, nighttime reassurance, or structured around-the-clock daily assistance.",
-    highlights: [
-      "Dedicated daytime and awake overnight caregiver shifts",
-      "Consistent sleep-safety monitoring and fall prevention",
-      "Scheduled medication reminders throughout day and night",
-      "Structured daily meals, hydration, and light mobility",
-      "Regular family updates from your local care coordinator",
-    ],
-    scheduleNote: "7-day coverage with coordinated shift handoffs",
-    image: "/images/hero-care.jpg",
   },
   {
     id: "specialized-cognitive-care",
@@ -198,17 +179,16 @@ export const SERVICES: ServiceItem[] = [
 
 export const OFFICE_LOCATIONS: OfficeLocation[] = [
   {
-    id: "chicago-hq",
-    name: "Chicago Headquarters",
-    badge: "Headquarters",
+    id: "chicago",
+    name: "Chicago",
+    badge: "Chicago Office",
     isPrimary: true,
-    isPlaceholder: true,
-    street: "Chicago Office Address (Pending Final Client Confirmation)",
-    cityStateZip: "Chicago, IL",
-    phone: "708-715-7440",
+    street: "10420 S. Ewing Ave",
+    cityStateZip: "Chicago, IL 60617",
+    phone: "708-879-2840",
     fax: "708-365-2949",
     email: "Info@a1-homecareservices.com",
-    hours: "Mon - Fri: 8:30 AM - 5:00 PM (24/7 Care Line Available)",
+    hours: "Mon - Fri: 9:00 AM - 5:00 PM",
     serviceAreas: [
       "Chicago",
       "Hyde Park",
@@ -219,19 +199,19 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
       "Evanston",
       "Greater Chicagoland",
     ],
-    notes: "Primary corporate headquarters, care coordination desk, and Chicagoland client support hub. Replace street and suite once final Chicago address is confirmed.",
+    notes: "Serving Chicago neighborhoods and surrounding suburbs with personalized in-home care coordination and family support.",
   },
   {
-    id: "homewood-branch",
-    name: "Homewood Branch Office",
-    badge: "Branch Office",
+    id: "homewood",
+    name: "Homewood",
+    badge: "Homewood Office",
     isPrimary: false,
     street: "920 175th Street, Suite 6",
     cityStateZip: "Homewood, IL 60430",
-    phone: "708-715-7440",
+    phone: "708-879-2840",
     fax: "708-365-2949",
     email: "Info@a1-homecareservices.com",
-    hours: "Mon - Fri: 8:30 AM - 5:00 PM (By Appointment & 24/7 On-Call)",
+    hours: "Mon - Fri: 9:00 AM - 5:00 PM",
     serviceAreas: [
       "Homewood",
       "Flossmoor",
@@ -242,7 +222,7 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
       "Orland Park",
       "Oak Forest",
     ],
-    notes: "South Chicagoland branch office supporting caregiver onboarding, scheduling, and in-home assessment coordination.",
+    notes: "Serving Homewood and South Suburban Chicagoland communities with caregiver onboarding, scheduling, and in-home assessments.",
   },
 ];
 
@@ -262,29 +242,15 @@ export const CAREER_ROLES: CareerRole[] = [
     ],
   },
   {
-    id: "cna-hha",
-    title: "Certified Nursing Assistant (CNA) / Home Health Aide",
+    id: "memory-care-specialist",
+    title: "Memory Care Specialist",
     type: "Full-Time / Part-Time",
-    schedule: "Flexible 4-Hour to 12-Hour Shifts",
+    schedule: "Daytime & Flexible Shifts",
     summary:
-      "Deliver dignified personal care, safe mobility transfers, grooming, and cognitive support for clients with higher daily care needs.",
+      "Provide patient, structured daily support and engaging cognitive routines for seniors navigating Alzheimer's disease, dementia, or memory changes.",
     requirements: [
-      "Active Illinois CNA certification or HHA training",
-      "Hands-on experience with transfers and personal hygiene",
-      "Current CPR / First Aid certification (or willingness to renew)",
-      "Strong communication with families and care coordinators",
-    ],
-  },
-  {
-    id: "live-in-overnight",
-    title: "24-Hour / Overnight Care Specialist",
-    type: "Shift Rotation",
-    schedule: "Overnight & Extended Coverage",
-    summary:
-      "Support clients who benefit from steady overnight reassurance, sleep-safety monitoring, and structured morning routines.",
-    requirements: [
-      "Experience supporting memory care or overnight safety",
-      "Calm judgment and clear shift-log documentation",
+      "Experience supporting seniors with memory loss, dementia, or Alzheimer's",
+      "Calm communication, patience, and gentle redirection skills",
       "Two verifiable professional or caregiving references",
       "Authorized to work in the United States",
     ],
@@ -306,7 +272,7 @@ export const CAREGIVER_BENEFITS = [
   },
   {
     title: "Supportive Office Coordinators",
-    description: "Work with a responsive local team you can reach 24/7 whenever you have a question on shift.",
+    description: "Work with a responsive local coordination team whenever you have a question on shift.",
   },
 ];
 
@@ -365,7 +331,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: "t4",
     quote:
-      "Having reliable 24-hour coverage let our family sleep through the night again. The coordinators check in regularly and treat my father with real dignity.",
+      "Having dependable daily care let our family balance work and rest again. The coordinators check in regularly and treat my father with real dignity.",
     author: "Marcus T.",
     relation: "Son of Client",
     location: "Olympia Fields, IL",
@@ -385,7 +351,7 @@ export const ONBOARDING_STEPS = [
     step: "01",
     title: "Speak With Our Care Team",
     description:
-      "Call 708-715-7440 or submit an appointment request online. We listen to your loved one's routine, health considerations, and schedule.",
+      "Call 708-879-2840 or submit an appointment request online. We listen to your loved one's routine, health considerations, and schedule.",
   },
   {
     step: "02",

@@ -47,8 +47,8 @@ export default function CareersPage() {
             </h1>
             <p className="text-lg text-[#4A5568] leading-relaxed">
               At A1 Home Care Services, caregivers are the heart of everything we
-              do. Join an agency that respects your schedule, supports you 24/7,
-              and matches you with families close to home.
+              do. Join an agency that respects your schedule, supports you on
+              every shift, and matches you with families close to home.
             </p>
             <a
               href="#employment-application"
@@ -112,7 +112,7 @@ export default function CareersPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {CAREER_ROLES.map((role) => {
               const isSelected = selectedRole === role.title;
               return (
@@ -210,8 +210,8 @@ export default function CareersPage() {
                   Prefer to Speak With Our Team?
                 </h3>
                 <p className="text-sm text-white/80 mt-2 leading-relaxed">
-                  Stay connected with our Chicago headquarters or Homewood branch
-                  for caregiver interview scheduling or application follow-ups.
+                  Stay connected with our Chicago or Homewood office for
+                  caregiver interview scheduling or application follow-ups.
                 </p>
               </div>
 
